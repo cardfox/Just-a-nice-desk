@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+
+body {
+    background-color: #576f7d;
+    color: #041214;
+    font-family: 'Chewy', serif;
+    text-align: center;
+}
+
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
+}
